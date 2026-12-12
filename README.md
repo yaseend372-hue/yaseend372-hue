@@ -1,16 +1,19 @@
-## Hi there 👋
+# Yaseen Dar
 
-<!--
-**yaseend372-hue/yaseend372-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology professional** · Tata Consultancy Services · Pune, India
 
-Here are some ideas to get you started:
+I work in technology at Tata Consultancy Services. I’m interested in practical software, thoughtful problem-solving, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Profile details
+
+```text
+Name: Yaseen Dar
+Organization: Tata Consultancy Services
+Location: Pune, India
+```
+
+This text is selectable and easy to copy. GitHub profile READMEs support formatted text and links, but not custom clipboard buttons or scripts.
+
+## Connect
+
+The best way to connect is through GitHub. I have not listed an email or other contact details here to avoid publishing information that was not provided.
